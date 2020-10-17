@@ -3,4 +3,4 @@
 2.
 3.
 4.
-5. [Проект 5](project5/index.html)
+5. [Проект 5](tree/main/project5)
